@@ -1,0 +1,15 @@
+{
+  "name": "artifact-canvas-starter",
+  "version": "0.1.0",
+  "createdFor": "CBT-style ChatGPT-like app artifact panel prototype",
+  "included": [
+    "React + Vite + TypeScript app",
+    "Markdown renderer",
+    "Mermaid renderer",
+    "CBT card renderer",
+    "Resizable/closable right panel",
+    "localStorage persistence",
+    "Cloudflare Agents integration notes",
+    "security and troubleshooting docs"
+  ]
+}
